@@ -1,0 +1,15 @@
+id: commerce-frontend-discovery
+version: 0.1.0
+global_scope: true
+domains:
+- catalog
+- discovery
+- pricing-promotions
+- international
+practices:
+- frontend
+- ux-accessibility
+- qa
+- product
+- experimentation
+overlays: []

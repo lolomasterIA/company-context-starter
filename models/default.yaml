@@ -1,0 +1,5 @@
+id: default
+harness: claude-code
+model_selector: '*'
+model_qualification: not-run
+notes: Aucun modèle ou budget imposé ; valider avec les évaluations avant promotion.

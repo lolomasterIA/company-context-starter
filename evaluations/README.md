@@ -1,0 +1,2 @@
+# Évaluations
+Les scénarios de référence vivent au plus près des contextes, dans les dossiers `evaluation/`. Le répertoire central contient les suites de sélection transverses. Les cas sont rédigés pour revue humaine ou consommation ultérieure par le manager ; aucun appel modèle dans ce dépôt. À mesurer : réussite des critères, violation bloquante, coûts et régressions selon modèle/profil/version. Conserver prompts, sorties expurgées, modèle exact, configuration et verdict dans un système approuvé. Ne pas promouvoir sur la seule validation statique.

@@ -1,0 +1,7 @@
+id: fashion
+includes:
+- commerce-critical
+contexts:
+- overlays.fashion.catalog.evaluation.size-mapping
+- overlays.fashion.returns-refunds.evaluation.exchange-race
+blocking: true

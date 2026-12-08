@@ -1,0 +1,19 @@
+id: commerce-checkout-backend
+version: 0.1.0
+global_scope: true
+domains:
+- cart-checkout
+- payments
+- orders
+- pricing-promotions
+- inventory
+- international
+practices:
+- backend
+- qa
+- security-privacy
+- integration
+- sre-platform
+- devex-delivery
+repository: checkout-api
+overlays: []

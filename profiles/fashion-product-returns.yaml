@@ -1,0 +1,17 @@
+id: fashion-product-returns
+version: 0.1.0
+global_scope: true
+domains:
+- returns-refunds
+- orders
+- payments
+- customer-service
+- fulfillment-delivery
+- international
+practices:
+- product
+- ux-accessibility
+- data-analytics
+- experimentation
+overlays:
+- fashion

@@ -1,0 +1,4 @@
+# Exemple : activer dans votre forge et remplacer les équipes par des identités réelles.
+# /global/policy/ @your-org/security @your-org/privacy
+# /domains/payments/ @your-org/payments
+# /practices/ @your-org/engineering-guilds

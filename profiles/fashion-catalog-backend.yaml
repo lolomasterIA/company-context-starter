@@ -1,0 +1,17 @@
+id: fashion-catalog-backend
+version: 0.1.0
+global_scope: true
+domains:
+- catalog
+- discovery
+- inventory
+- international
+practices:
+- backend
+- qa
+- data-analytics
+- integration
+- security-privacy
+repository: catalog-api
+overlays:
+- fashion

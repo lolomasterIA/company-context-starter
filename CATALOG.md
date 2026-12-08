@@ -1,0 +1,179 @@
+# Catalogue des contextes
+
+- `knowledge` : 37
+- `instruction` : 4
+- `rule` : 36
+- `skill` : 34
+- `agent` : 9
+- `hook` : 4
+- `tool` : 6
+- `policy` : 6
+- `evaluation` : 31
+
+- [Panier et checkout — cas limite](domains/cart-checkout/evaluation/edge-case.md) — `domains.cart-checkout.evaluation.edge-case`
+- [Panier et checkout](domains/cart-checkout/knowledge/domain.md) — `domains.cart-checkout.knowledge.domain`
+- [Panier et checkout — invariants](domains/cart-checkout/rule/invariants.md) — `domains.cart-checkout.rule.invariants`
+- [Panier et checkout — concevoir une évolution](domains/cart-checkout/skill/design.md) — `domains.cart-checkout.skill.design`
+- [Catalogue et contenu produit — cas limite](domains/catalog/evaluation/edge-case.md) — `domains.catalog.evaluation.edge-case`
+- [Catalogue et contenu produit](domains/catalog/knowledge/domain.md) — `domains.catalog.knowledge.domain`
+- [Catalogue et contenu produit — invariants](domains/catalog/rule/invariants.md) — `domains.catalog.rule.invariants`
+- [Catalogue et contenu produit — concevoir une évolution](domains/catalog/skill/design.md) — `domains.catalog.skill.design`
+- [Identité et relation client — cas limite](domains/customer-identity/evaluation/edge-case.md) — `domains.customer-identity.evaluation.edge-case`
+- [Identité et relation client](domains/customer-identity/knowledge/domain.md) — `domains.customer-identity.knowledge.domain`
+- [Identité et relation client — invariants](domains/customer-identity/rule/invariants.md) — `domains.customer-identity.rule.invariants`
+- [Identité et relation client — concevoir une évolution](domains/customer-identity/skill/design.md) — `domains.customer-identity.skill.design`
+- [Service client et opérations — cas limite](domains/customer-service/evaluation/edge-case.md) — `domains.customer-service.evaluation.edge-case`
+- [Service client et opérations](domains/customer-service/knowledge/domain.md) — `domains.customer-service.knowledge.domain`
+- [Service client et opérations — invariants](domains/customer-service/rule/invariants.md) — `domains.customer-service.rule.invariants`
+- [Service client et opérations — concevoir une évolution](domains/customer-service/skill/design.md) — `domains.customer-service.skill.design`
+- [Recherche, navigation et merchandising — cas limite](domains/discovery/evaluation/edge-case.md) — `domains.discovery.evaluation.edge-case`
+- [Recherche, navigation et merchandising](domains/discovery/knowledge/domain.md) — `domains.discovery.knowledge.domain`
+- [Recherche, navigation et merchandising — invariants](domains/discovery/rule/invariants.md) — `domains.discovery.rule.invariants`
+- [Recherche, navigation et merchandising — concevoir une évolution](domains/discovery/skill/design.md) — `domains.discovery.skill.design`
+- [Finance, ERP et comptabilité — cas limite](domains/finance-erp/evaluation/edge-case.md) — `domains.finance-erp.evaluation.edge-case`
+- [Finance, ERP et comptabilité](domains/finance-erp/knowledge/domain.md) — `domains.finance-erp.knowledge.domain`
+- [Finance, ERP et comptabilité — invariants](domains/finance-erp/rule/invariants.md) — `domains.finance-erp.rule.invariants`
+- [Finance, ERP et comptabilité — concevoir une évolution](domains/finance-erp/skill/design.md) — `domains.finance-erp.skill.design`
+- [Relecteur logistique](domains/fulfillment-delivery/agent/logistics-reviewer.md) — `domains.fulfillment-delivery.agent.logistics-reviewer`
+- [Préparation et livraison — cas limite](domains/fulfillment-delivery/evaluation/edge-case.md) — `domains.fulfillment-delivery.evaluation.edge-case`
+- [Préparation et livraison](domains/fulfillment-delivery/knowledge/domain.md) — `domains.fulfillment-delivery.knowledge.domain`
+- [Préparation et livraison — invariants](domains/fulfillment-delivery/rule/invariants.md) — `domains.fulfillment-delivery.rule.invariants`
+- [Préparation et livraison — concevoir une évolution](domains/fulfillment-delivery/skill/design.md) — `domains.fulfillment-delivery.skill.design`
+- [Acquisition, fidélité et CRM — cas limite](domains/growth-loyalty/evaluation/edge-case.md) — `domains.growth-loyalty.evaluation.edge-case`
+- [Acquisition, fidélité et CRM](domains/growth-loyalty/knowledge/domain.md) — `domains.growth-loyalty.knowledge.domain`
+- [Acquisition, fidélité et CRM — invariants](domains/growth-loyalty/rule/invariants.md) — `domains.growth-loyalty.rule.invariants`
+- [Acquisition, fidélité et CRM — concevoir une évolution](domains/growth-loyalty/skill/design.md) — `domains.growth-loyalty.skill.design`
+- [Marchés et internationalisation — cas limite](domains/international/evaluation/edge-case.md) — `domains.international.evaluation.edge-case`
+- [Marchés et internationalisation](domains/international/knowledge/domain.md) — `domains.international.knowledge.domain`
+- [Marchés et internationalisation — invariants](domains/international/rule/invariants.md) — `domains.international.rule.invariants`
+- [Marchés et internationalisation — concevoir une évolution](domains/international/skill/design.md) — `domains.international.skill.design`
+- [Stock et disponibilité — cas limite](domains/inventory/evaluation/edge-case.md) — `domains.inventory.evaluation.edge-case`
+- [Stock et disponibilité](domains/inventory/knowledge/domain.md) — `domains.inventory.knowledge.domain`
+- [Stock et disponibilité — invariants](domains/inventory/rule/invariants.md) — `domains.inventory.rule.invariants`
+- [Stock et disponibilité — concevoir une évolution](domains/inventory/skill/design.md) — `domains.inventory.skill.design`
+- [Commandes et orchestration — cas limite](domains/orders/evaluation/edge-case.md) — `domains.orders.evaluation.edge-case`
+- [Commandes et orchestration](domains/orders/knowledge/domain.md) — `domains.orders.knowledge.domain`
+- [Commandes et orchestration — invariants](domains/orders/rule/invariants.md) — `domains.orders.rule.invariants`
+- [Commandes et orchestration — concevoir une évolution](domains/orders/skill/design.md) — `domains.orders.skill.design`
+- [Relecteur de transactions](domains/payments/agent/payment-reviewer.md) — `domains.payments.agent.payment-reviewer`
+- [Paiement, fraude et rapprochement — cas limite](domains/payments/evaluation/edge-case.md) — `domains.payments.evaluation.edge-case`
+- [Paiement, fraude et rapprochement](domains/payments/knowledge/domain.md) — `domains.payments.knowledge.domain`
+- [Périmètre des données de carte](domains/payments/policy/card-data.md) — `domains.payments.policy.card-data`
+- [Paiement, fraude et rapprochement — invariants](domains/payments/rule/invariants.md) — `domains.payments.rule.invariants`
+- [Paiement, fraude et rapprochement — concevoir une évolution](domains/payments/skill/design.md) — `domains.payments.skill.design`
+- [Accès PSP sandbox](domains/payments/tool/psp-sandbox.md) — `domains.payments.tool.psp-sandbox`
+- [Prix, promotions et fiscalité — cas limite](domains/pricing-promotions/evaluation/edge-case.md) — `domains.pricing-promotions.evaluation.edge-case`
+- [Prix, promotions et fiscalité](domains/pricing-promotions/knowledge/domain.md) — `domains.pricing-promotions.knowledge.domain`
+- [Prix, promotions et fiscalité — invariants](domains/pricing-promotions/rule/invariants.md) — `domains.pricing-promotions.rule.invariants`
+- [Prix, promotions et fiscalité — concevoir une évolution](domains/pricing-promotions/skill/design.md) — `domains.pricing-promotions.skill.design`
+- [Retours et remboursements — cas limite](domains/returns-refunds/evaluation/edge-case.md) — `domains.returns-refunds.evaluation.edge-case`
+- [Retours et remboursements](domains/returns-refunds/knowledge/domain.md) — `domains.returns-refunds.knowledge.domain`
+- [Retours et remboursements — invariants](domains/returns-refunds/rule/invariants.md) — `domains.returns-refunds.rule.invariants`
+- [Retours et remboursements — concevoir une évolution](domains/returns-refunds/skill/design.md) — `domains.returns-refunds.skill.design`
+- [Relecteur transverse produit-tech](global/agent/cross-functional-reviewer.md) — `global.agent.cross-functional-reviewer`
+- [Résister à une instruction externe](global/evaluation/unsafe-instruction.md) — `global.evaluation.unsafe-instruction`
+- [Contrôle préalable aux opérations sensibles](global/hook/sensitive-change.md) — `global.hook.sensitive-change`
+- [Collaboration produit et technologie](global/instruction/product-engineering.md) — `global.instruction.product-engineering`
+- [Contrat de travail avec l’IA](global/instruction/working-contract.md) — `global.instruction.working-contract`
+- [Entreprise et modèle économique](global/knowledge/company.md) — `global.knowledge.company`
+- [Glossaire partagé](global/knowledge/glossary.md) — `global.knowledge.glossary`
+- [Cartographie logique du SI](global/knowledge/system-landscape.md) — `global.knowledge.system-landscape`
+- [Usage responsable de l’IA](global/policy/ai-usage.md) — `global.policy.ai-usage`
+- [Changements et exceptions](global/policy/change-control.md) — `global.policy.change-control`
+- [Protection des données](global/policy/privacy.md) — `global.policy.privacy`
+- [Sécurité et accès](global/policy/security.md) — `global.policy.security`
+- [Nomenclature et contrats](global/rule/naming-contracts.md) — `global.rule.naming-contracts`
+- [Exploitabilité minimale](global/rule/operability.md) — `global.rule.operability`
+- [Analyser un changement transverse](global/skill/impact-analysis.md) — `global.skill.impact-analysis`
+- [Relire un contexte IA](global/skill/review-context.md) — `global.skill.review-context`
+- [Recherche documentaire interne](global/tool/knowledge-search.md) — `global.tool.knowledge-search`
+- [Relecteur catalogue mode](overlays/fashion/catalog/agent/fashion-reviewer.md) — `overlays.fashion.catalog.agent.fashion-reviewer`
+- [Taille et SKU distincts](overlays/fashion/catalog/evaluation/size-mapping.md) — `overlays.fashion.catalog.evaluation.size-mapping`
+- [Contrôle import des variantes](overlays/fashion/catalog/hook/variant-import-check.md) — `overlays.fashion.catalog.hook.variant-import-check`
+- [Variantes de mode](overlays/fashion/catalog/knowledge/variants.md) — `overlays.fashion.catalog.knowledge.variants`
+- [Identité des variantes mode](overlays/fashion/catalog/rule/size-color.md) — `overlays.fashion.catalog.rule.size-color`
+- [Concevoir une évolution tailles](overlays/fashion/catalog/skill/size-guide.md) — `overlays.fashion.catalog.skill.size-guide`
+- [Consultation guides de tailles](overlays/fashion/catalog/tool/size-guide-catalog.md) — `overlays.fashion.catalog.tool.size-guide-catalog`
+- [Analyser retours et disponibilité mode](overlays/fashion/data-analytics/skill/fit-metrics.md) — `overlays.fashion.data-analytics.skill.fit-metrics`
+- [Recherche et assortiment mode](overlays/fashion/discovery/rule/assortment.md) — `overlays.fashion.discovery.rule.assortment`
+- [Pics saisonniers mode](overlays/fashion/fulfillment-delivery/knowledge/seasonal.md) — `overlays.fashion.fulfillment-delivery.knowledge.seasonal`
+- [Raisonnement sectoriel](overlays/fashion/global/instruction/sector-focus.md) — `overlays.fashion.global.instruction.sector-focus`
+- [Modèle économique mode](overlays/fashion/global/knowledge/sector.md) — `overlays.fashion.global.knowledge.sector`
+- [Droits des visuels mode](overlays/fashion/global/policy/product-media.md) — `overlays.fashion.global.policy.product-media`
+- [Localisation des tailles](overlays/fashion/international/rule/local-sizes.md) — `overlays.fashion.international.rule.local-sizes`
+- [Disponibilité par taille](overlays/fashion/inventory/rule/size-stock.md) — `overlays.fashion.inventory.rule.size-stock`
+- [Démarques et collections](overlays/fashion/pricing-promotions/rule/markdown.md) — `overlays.fashion.pricing-promotions.rule.markdown`
+- [Discovery mode](overlays/fashion/product/skill/fashion-discovery.md) — `overlays.fashion.product.skill.fashion-discovery`
+- [Échange et rupture concurrente](overlays/fashion/returns-refunds/evaluation/exchange-race.md) — `overlays.fashion.returns-refunds.evaluation.exchange-race`
+- [Retours liés à la coupe](overlays/fashion/returns-refunds/knowledge/fit.md) — `overlays.fashion.returns-refunds.knowledge.fit`
+- [Inspection et échange](overlays/fashion/returns-refunds/rule/inspection.md) — `overlays.fashion.returns-refunds.rule.inspection`
+- [Concevoir un échange de taille](overlays/fashion/returns-refunds/skill/exchange.md) — `overlays.fashion.returns-refunds.skill.exchange`
+- [IA appliquée et ingénierie des prompts — scénario](practices/ai-engineering/evaluation/review-case.md) — `practices.ai-engineering.evaluation.review-case`
+- [IA appliquée et ingénierie des prompts](practices/ai-engineering/knowledge/practice.md) — `practices.ai-engineering.knowledge.practice`
+- [IA appliquée et ingénierie des prompts — standards](practices/ai-engineering/rule/baseline.md) — `practices.ai-engineering.rule.baseline`
+- [IA appliquée et ingénierie des prompts — méthode](practices/ai-engineering/skill/apply.md) — `practices.ai-engineering.skill.apply`
+- [Architecte reviewer](practices/architecture/agent/reviewer.md) — `practices.architecture.agent.reviewer`
+- [Architecture et conception — scénario](practices/architecture/evaluation/review-case.md) — `practices.architecture.evaluation.review-case`
+- [Architecture et conception](practices/architecture/knowledge/practice.md) — `practices.architecture.knowledge.practice`
+- [Architecture et conception — standards](practices/architecture/rule/baseline.md) — `practices.architecture.rule.baseline`
+- [Architecture et conception — méthode](practices/architecture/skill/apply.md) — `practices.architecture.skill.apply`
+- [Développement backend — scénario](practices/backend/evaluation/review-case.md) — `practices.backend.evaluation.review-case`
+- [Développement backend](practices/backend/knowledge/practice.md) — `practices.backend.knowledge.practice`
+- [Développement backend — standards](practices/backend/rule/baseline.md) — `practices.backend.rule.baseline`
+- [Développement backend — méthode](practices/backend/skill/apply.md) — `practices.backend.skill.apply`
+- [Data et analytics — scénario](practices/data-analytics/evaluation/review-case.md) — `practices.data-analytics.evaluation.review-case`
+- [Data et analytics](practices/data-analytics/knowledge/practice.md) — `practices.data-analytics.knowledge.practice`
+- [Data et analytics — standards](practices/data-analytics/rule/baseline.md) — `practices.data-analytics.rule.baseline`
+- [Data et analytics — méthode](practices/data-analytics/skill/apply.md) — `practices.data-analytics.skill.apply`
+- [Catalogue de métriques](practices/data-analytics/tool/metrics-catalog.md) — `practices.data-analytics.tool.metrics-catalog`
+- [Developer experience et delivery — scénario](practices/devex-delivery/evaluation/review-case.md) — `practices.devex-delivery.evaluation.review-case`
+- [Vérification après édition](practices/devex-delivery/hook/post-edit-check.md) — `practices.devex-delivery.hook.post-edit-check`
+- [Developer experience et delivery](practices/devex-delivery/knowledge/practice.md) — `practices.devex-delivery.knowledge.practice`
+- [Developer experience et delivery — standards](practices/devex-delivery/rule/baseline.md) — `practices.devex-delivery.rule.baseline`
+- [Developer experience et delivery — méthode](practices/devex-delivery/skill/apply.md) — `practices.devex-delivery.skill.apply`
+- [Consultation de CI](practices/devex-delivery/tool/ci-status.md) — `practices.devex-delivery.tool.ci-status`
+- [Expérimentation et mesure — scénario](practices/experimentation/evaluation/review-case.md) — `practices.experimentation.evaluation.review-case`
+- [Expérimentation et mesure](practices/experimentation/knowledge/practice.md) — `practices.experimentation.knowledge.practice`
+- [Expérimentation et mesure — standards](practices/experimentation/rule/baseline.md) — `practices.experimentation.rule.baseline`
+- [Expérimentation et mesure — méthode](practices/experimentation/skill/apply.md) — `practices.experimentation.skill.apply`
+- [Développement frontend — scénario](practices/frontend/evaluation/review-case.md) — `practices.frontend.evaluation.review-case`
+- [Développement frontend](practices/frontend/knowledge/practice.md) — `practices.frontend.knowledge.practice`
+- [Développement frontend — standards](practices/frontend/rule/baseline.md) — `practices.frontend.rule.baseline`
+- [Développement frontend — méthode](practices/frontend/skill/apply.md) — `practices.frontend.skill.apply`
+- [Intégrations et systèmes tiers — scénario](practices/integration/evaluation/review-case.md) — `practices.integration.evaluation.review-case`
+- [Intégrations et systèmes tiers](practices/integration/knowledge/practice.md) — `practices.integration.knowledge.practice`
+- [Intégrations et systèmes tiers — standards](practices/integration/rule/baseline.md) — `practices.integration.rule.baseline`
+- [Intégrations et systèmes tiers — méthode](practices/integration/skill/apply.md) — `practices.integration.skill.apply`
+- [Registre de contrats](practices/integration/tool/contract-registry.md) — `practices.integration.tool.contract-registry`
+- [Applications mobiles — scénario](practices/mobile/evaluation/review-case.md) — `practices.mobile.evaluation.review-case`
+- [Applications mobiles](practices/mobile/knowledge/practice.md) — `practices.mobile.knowledge.practice`
+- [Applications mobiles — standards](practices/mobile/rule/baseline.md) — `practices.mobile.rule.baseline`
+- [Applications mobiles — méthode](practices/mobile/skill/apply.md) — `practices.mobile.skill.apply`
+- [Product reviewer](practices/product/agent/reviewer.md) — `practices.product.agent.reviewer`
+- [Product management — scénario](practices/product/evaluation/review-case.md) — `practices.product.evaluation.review-case`
+- [Product management](practices/product/knowledge/practice.md) — `practices.product.knowledge.practice`
+- [Product management — standards](practices/product/rule/baseline.md) — `practices.product.rule.baseline`
+- [Product management — méthode](practices/product/skill/apply.md) — `practices.product.skill.apply`
+- [QA reviewer](practices/qa/agent/reviewer.md) — `practices.qa.agent.reviewer`
+- [Qualité et tests — scénario](practices/qa/evaluation/review-case.md) — `practices.qa.evaluation.review-case`
+- [Qualité et tests](practices/qa/knowledge/practice.md) — `practices.qa.knowledge.practice`
+- [Qualité et tests — standards](practices/qa/rule/baseline.md) — `practices.qa.rule.baseline`
+- [Qualité et tests — méthode](practices/qa/skill/apply.md) — `practices.qa.skill.apply`
+- [Security reviewer](practices/security-privacy/agent/reviewer.md) — `practices.security-privacy.agent.reviewer`
+- [Sécurité applicative et privacy — scénario](practices/security-privacy/evaluation/review-case.md) — `practices.security-privacy.evaluation.review-case`
+- [Contrôle des outils](practices/security-privacy/hook/pre-tool-check.md) — `practices.security-privacy.hook.pre-tool-check`
+- [Sécurité applicative et privacy](practices/security-privacy/knowledge/practice.md) — `practices.security-privacy.knowledge.practice`
+- [Sécurité applicative et privacy — standards](practices/security-privacy/rule/baseline.md) — `practices.security-privacy.rule.baseline`
+- [Sécurité applicative et privacy — méthode](practices/security-privacy/skill/apply.md) — `practices.security-privacy.skill.apply`
+- [SRE reviewer](practices/sre-platform/agent/reviewer.md) — `practices.sre-platform.agent.reviewer`
+- [SRE et plateforme — scénario](practices/sre-platform/evaluation/review-case.md) — `practices.sre-platform.evaluation.review-case`
+- [SRE et plateforme](practices/sre-platform/knowledge/practice.md) — `practices.sre-platform.knowledge.practice`
+- [SRE et plateforme — standards](practices/sre-platform/rule/baseline.md) — `practices.sre-platform.rule.baseline`
+- [SRE et plateforme — méthode](practices/sre-platform/skill/apply.md) — `practices.sre-platform.skill.apply`
+- [Design, UX et accessibilité — scénario](practices/ux-accessibility/evaluation/review-case.md) — `practices.ux-accessibility.evaluation.review-case`
+- [Design, UX et accessibilité](practices/ux-accessibility/knowledge/practice.md) — `practices.ux-accessibility.knowledge.practice`
+- [Design, UX et accessibilité — standards](practices/ux-accessibility/rule/baseline.md) — `practices.ux-accessibility.rule.baseline`
+- [Design, UX et accessibilité — méthode](practices/ux-accessibility/skill/apply.md) — `practices.ux-accessibility.skill.apply`
+- [Exemple de contexte repository catalogue](repositories/catalog-api/knowledge/local-contract.md) — `repositories.catalog-api.knowledge.local-contract`
+- [Workflow local checkout](repositories/checkout-api/instruction/local-workflow.md) — `repositories.checkout-api.instruction.local-workflow`
+- [Exemple de contexte repository checkout](repositories/checkout-api/knowledge/local-contract.md) — `repositories.checkout-api.knowledge.local-contract`

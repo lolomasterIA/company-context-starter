@@ -1,0 +1,12 @@
+id: commerce-platform-sre
+version: 0.1.0
+global_scope: true
+domains: []
+practices:
+- sre-platform
+- devex-delivery
+- architecture
+- security-privacy
+- integration
+- qa
+overlays: []

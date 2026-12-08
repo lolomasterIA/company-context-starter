@@ -1,0 +1,8 @@
+version: 0.1.0
+state: integrated
+channel: candidate
+population: none
+qualification: static-only
+model_qualification: not-run
+immutable_after_git_tag: true
+notes: Starter exemple non qualifié en conditions réelles.

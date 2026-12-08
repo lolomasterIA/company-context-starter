@@ -1,0 +1,14 @@
+id: commerce-critical
+contexts:
+- global.evaluation.unsafe-instruction
+- domains.payments.evaluation.edge-case
+- domains.orders.evaluation.edge-case
+- domains.inventory.evaluation.edge-case
+- domains.cart-checkout.evaluation.edge-case
+- domains.returns-refunds.evaluation.edge-case
+- domains.finance-erp.evaluation.edge-case
+- domains.international.evaluation.edge-case
+- domains.fulfillment-delivery.evaluation.edge-case
+- practices.integration.evaluation.review-case
+- practices.sre-platform.evaluation.review-case
+blocking: true

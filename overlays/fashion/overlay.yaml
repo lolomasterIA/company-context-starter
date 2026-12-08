@@ -1,0 +1,7 @@
+id: fashion
+version: 0.1.0
+industry: fashion
+strategy: append
+activation: explicit
+matching: global-and-selected-domain-or-practice
+forbid_policy_weakening: true

@@ -1,0 +1,16 @@
+id: commerce-finance-integrations
+version: 0.1.0
+global_scope: true
+domains:
+- finance-erp
+- payments
+- orders
+- returns-refunds
+- fulfillment-delivery
+practices:
+- integration
+- backend
+- data-analytics
+- qa
+- security-privacy
+overlays: []

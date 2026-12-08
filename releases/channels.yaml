@@ -1,0 +1,15 @@
+states:
+  draft: local
+  integrated: candidate
+  pilot: canary
+  generalized: stable
+channels:
+  candidate:
+    version: 0.1.0
+    population: none
+  canary:
+    version: null
+    population: none
+  stable:
+    version: null
+    population: none

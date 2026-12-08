@@ -1,0 +1,3 @@
+# Contribution
+
+Une PR porte une modification cohérente, son propriétaire, sa motivation, les profils touchés et des évaluations. Vérifier les sources, retirer informations réelles sensibles et éviter les doublons. Versionner le contexte modifié et le dépôt lors d’une release. Ne pas réécrire une release taguée. Brouillon local → intégré/candidate → pilote/canary → généralisé/stable, après qualification et approbation adaptées. L'état de qualification est distinct du canal, du modèle et de la population. Les politiques nécessitent revue du propriétaire compétent. Les noms d’équipes sont fictifs ; configurer CODEOWNERS sur la forge. Le contrôle statique ne remplace ni revue ni évaluation modèle.

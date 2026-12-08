@@ -1,0 +1,16 @@
+id: company-context-starter
+version: 0.1.0
+language: fr
+status: integrated
+qualification: static-only
+industry: ecommerce
+example_only: true
+scope_roots:
+- global
+- domains
+- practices
+- overlays
+- repositories
+default_harness: claude-code
+default_channel: candidate
+production_approved: false
